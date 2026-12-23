@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Mgawa Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-brand">
+            <img src="logo.png" alt="Coat of Arms" class="school-logo">
+            <div>
+                <h1>MGAWA SECONDARY SCHOOL</h1>
+                <p>Quality Education for National Development</p>
+            </div>
+        </div>
+        <button class="menu-btn" onclick="openDashboard()">☰</button>
+    </header>
+
+    <div id="myDashboard" class="right-dashboard">
+        <button class="close-btn" onclick="closeDashboard()">&times;</button>
+        <a href="index.html" class="active">Home Page</a>
+        <a href="about.html">About Us</a>
+    
+       <a href="academics.html">Academic Sections</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+   <a href="students.html">Students</a>
+    </div>
+
+    <div class="container">
+        <h2>Welcome to Mgawa Secondary School</h2>
+
+        <div class="student-photo-box">
+            <img src="mgaw.jpg" alt="Mgawa Secondary School">
+            <p>Students and Campus of Mgawa Secondary School.</p>
+        </div>
+
+        <p>We are delighted to welcome you to the official website of Mgawa Secondary School. Our school is dedicated to providing quality education, good upbringing, and high discipline to all students.</p>
+        <br>
+        <p>Click the <strong>"☰"</strong> icon at the top right corner to open the dashboard and navigate to other pages of the school.</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Mgawa Secondary School. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function openDashboard() { document.getElementById("myDashboard").style.width = "250px"; }
+        function closeDashboard() { document.getElementById("myDashboard").style.width = "0"; }
+    </script>
+</body>
+</html>

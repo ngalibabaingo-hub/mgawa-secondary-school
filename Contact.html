@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Mgawa Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div>
+            <h1>MGAWA SECONDARY SCHOOL</h1>
+            <p>Get in Touch</p>
+        </div>
+        <button class="menu-btn" onclick="openDashboard()">☰</button>
+    </header>
+
+    <div id="myDashboard" class="right-dashboard">
+        <button class="close-btn" onclick="closeDashboard()">&times;</button>
+        <a href="index.html">Home Page</a>
+        <a href="about.html">About Us</a>
+        <a href="students.html">Students</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html" class="active">Contact</a>
+    <a href="academics.html">Academic Sections</a>
+    </div>
+
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p><strong>Address:</strong> P.O. Box 123, Mgawa</p>
+        <p><strong>Phone:</strong> +255 752962928</p>
+        <p><strong>Email:</strong> info@mgawasecondary.ac.tz</p>
+        <br>
+<p><strong>LOCATION:</strong> KIGOMA DC</p>
+        <br>
+
+
+        <form onsubmit="alert('Your message has been received!'); return false;">
+            <label>Your Name:</label>
+            <input type="text" required placeholder="Enter your name">
+
+            <label>Your Message:</label>
+            <textarea rows="4" required placeholder="Write your message here..."></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Mgawa Secondary School. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function openDashboard() { document.getElementById("myDashboard").style.width = "250px"; }
+        function closeDashboard() { document.getElementById("myDashboard").style.width = "0"; }
+    </script>
+</body>
+</html>

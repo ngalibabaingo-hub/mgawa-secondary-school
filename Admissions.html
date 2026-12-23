@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admissions - Mgawa Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body.admissions-page {
+            background-color: #eef4fa;
+        }
+        .adm-container {
+            max-width: 900px;
+            margin: 25px auto;
+            padding: 0 20px;
+        }
+        .adm-title {
+            color: #0b532c;
+            font-size: 28px;
+            margin-bottom: 5px;
+            border-bottom: none;
+        }
+        .adm-subtitle {
+            color: #555;
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+        .adm-banner-img {
+            width: 100%;
+            max-height: 380px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #d4af37;
+            display: block;
+            margin-bottom: 20px;
+        }
+        .adm-card {
+            background-color: #ffffff;
+            padding: 22px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+            margin-bottom: 25px;
+        }
+        .adm-card h3 {
+            color: #0b532c;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+        .adm-card p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+        .btn-explore {
+            display: block;
+            width: 100%;
+            background-color: #0b532c;
+            color: #ffd700;
+            text-align: center;
+            padding: 14px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 6px;
+            transition: 0.2s;
+        }
+        .btn-explore:hover {
+            background-color: #083d20;
+        }
+        .sub-heading {
+            color: #0b532c;
+            font-size: 20px;
+            margin-bottom: 12px;
+            font-weight: bold;
+        }
+        /* Grid ya Available Classes */
+        .classes-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+        .class-card {
+            background-color: #ffffff;
+            padding: 22px 15px;
+            text-align: center;
+            border-radius: 8px;
+            border: 1px solid #d8e2ec;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            color: #0b532c;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .class-card .icon {
+            font-size: 26px;
+            display: block;
+            margin-bottom: 8px;
+        }
+        /* Viungo vya Kurasa Nyingine za Udahili */
+        .quick-links-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 25px;
+        }
+        .quick-links-grid a {
+            background-color: #ffffff;
+            padding: 14px;
+            border-left: 4px solid #d4af37;
+            border-radius: 6px;
+            text-decoration: none;
+            color: #0b532c;
+            font-weight: bold;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+            transition: 0.2s;
+        }
+        .quick-links-grid a:hover {
+            background-color: #0b532c;
+            color: #ffd700;
+        }
+        /* Why Choose Us Box */
+        .why-us-box {
+            background-color: #ffffff;
+            padding: 18px;
+            border-radius: 8px;
+            border: 1px solid #d8e2ec;
+            text-align: center;
+            font-weight: bold;
+            color: #222;
+            margin-bottom: 22px;
+        }
+        /* Start Your Admission Journey Banner */
+        .journey-banner {
+            background-color: #0b532c;
+            color: #ffffff;
+            text-align: center;
+            padding: 22px;
+            border-radius: 8px;
+            border-bottom: 4px solid #d4af37;
+            margin-bottom: 20px;
+        }
+        .journey-banner a {
+            color: #ffd700;
+            font-size: 22px;
+            font-weight: bold;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 6px;
+        }
+        .journey-banner p {
+            font-size: 14px;
+            color: #e0e8e2;
+        }
+        /* Angalizo la Project */
+        .project-note {
+            background-color: #fff9e6;
+            border-left: 4px solid #d4af37;
+            padding: 14px 18px;
+            border-radius: 5px;
+            font-size: 14px;
+            color: #444;
+            margin-bottom: 20px;
+        }
+        @media (max-width: 600px) {
+            .classes-grid, .quick-links-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="admissions-page">
+
+    <header>
+        <div class="header-brand">
+            <img src="logo.png" alt="Coat of Arms" class="school-logo">
+            <div>
+                <h1>MGAWA SECONDARY SCHOOL</h1>
+                <p>Quality Education for National Development</p>
+                <p style="color: #ffd700; font-style: italic; font-weight: bold; font-size: 13px;">School Motto: "Education is Power"</p>
+            </div>
+        </div>
+        <button class="menu-btn" onclick="openDashboard()">☰</button>
+    </header>
+
+    <!-- Dashboard ya Kulia -->
+    <div id="myDashboard" class="right-dashboard">
+        <button class="close-btn" onclick="closeDashboard()">&times;</button>
+        <a href="index.html">Home Page</a>
+        <a href="about.html">About Us</a>
+        <a href="academics.html">Academic Sections</a>
+        <a href="students.html">Students</a>
+        <a href="admissions.html" class="active">Admissions</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="adm-container">
+        <h2 class="adm-title">ADMISSIONS</h2>
+        <p class="adm-subtitle">Welcome to Mgawa Secondary School: Start your journey towards a brighter future.</p>
+
+        <!-- Picha Kuu ya Wanafunzi -->
+        <img src="students-group.jpg" alt="Mgawa Secondary School Students" class="adm-banner-img">
+
+        <!-- Welcome Card & Explore Button -->
+        <div class="adm-card">
+            <h3>Welcome to Mgawa Secondary School</h3>
+            <p>Discover our admission opportunities and learn how to join our school.</p>
+            <a href="requirements.html" class="btn-explore">Explore Admission Requirements</a>
+        </div>
+
+        <!-- Available Classes -->
+        <div class="sub-heading">Available Classes</div>
+        <div class="classes-grid">
+            <div class="class-card">
+                <span class="icon">🎓</span>
+                Form One
+            </div>
+            <div class="class-card">
+                <span class="icon">🎓</span>
+                Form Two
+            </div>
+            <div class="class-card">
+                <span class="icon">🎓</span>
+                Form Three
+            </div>
+            <div class="class-card">
+                <span class="icon">🎓</span>
+                Form Four
+            </div>
+        </div>
+
+        <!-- Kurasa za Ndani za Udahili (Kama ilivyoelekezwa) -->
+        <div class="sub-heading">Admission Information & Steps</div>
+        <div class="quick-links-grid">
+            <a href="requirements.html">Admission Requirements &rarr;</a>
+            <a href="application-process.html">Application Process &rarr;</a>
+            <a href="apply.html">Apply Online &rarr;</a>
+            <a href="joining-instructions.html">Joining Instructions &rarr;</a>
+        </div>
+
+        <!-- Why Choose Us? -->
+        <div class="sub-heading">Why Choose Us?</div>
+        <div class="why-us-box">
+            Quality Education &bull; Discipline &bull; Academic Development
+        </div>
+
+        <!-- Start Your Admission Journey -->
+        <div class="journey-banner">
+            <a href="contact.html">Start Your Admission Journey</a>
+            <p>Contact our school for more information.</p>
+        </div>
+
+    
+       <!-- Important / Note -->
+<div class="project-note">
+    <strong>Important:</strong> This is a  website template; official and verified details for Mgawa Secondary School (such as school fees, boarding facilities, phone numbers, and open admission classes) should be filled in after confirmation from the school administration.
+</div>
+
+    </div>
+
+    <footer>
+        <p><strong>MGAWA SECONDARY SCHOOL</strong></p>
+        <p style="color: #ffd700; font-size: 14px;">Education for a Better Future — <em>"Education is Power"</em></p>
+    </footer>
+
+    <script>
+        function openDashboard() { document.getElementById("myDashboard").style.width = "250px"; }
+        function closeDashboard() { document.getElementById("myDashboard").style.width = "0"; }
+    </script>
+</body>
+</html>

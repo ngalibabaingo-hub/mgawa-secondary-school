@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Requirements - Mgawa Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #eef4fa;">
+
+    <header>
+        <div class="header-brand">
+            <img src="logo.png" alt="Coat of Arms" class="school-logo">
+            <div>
+                <h1>MGAWA SECONDARY SCHOOL</h1>
+                <p>Quality Education for National Development</p>
+                <p style="color: #ffd700; font-style: italic; font-weight: bold; font-size: 13px;">School Motto: "Education is Power"</p>
+            </div>
+        </div>
+        <button class="menu-btn" onclick="openDashboard()">☰</button>
+    </header>
+
+    <!-- Dashboard ya Kulia -->
+    <div id="myDashboard" class="right-dashboard">
+        <button class="close-btn" onclick="closeDashboard()">&times;</button>
+        <a href="index.html">Home Page</a>
+        <a href="about.html">About Us</a>
+        <a href="academics.html">Academic Sections</a>
+        <a href="students.html">Students</a>
+        <a href="admissions.html" class="active">Admissions</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="container" style="background-color: #f8fbff; border: 1px solid #d0e2f2;">
+        <h2>Admission Requirements</h2>
+        <p style="margin-bottom: 20px;">
+            To ensure a smooth enrollment process at <strong>Mgawa Secondary School</strong>, all prospective students and parents/guardians must prepare and submit the following required documents according to the class level:
+        </p>
+
+        <!-- Form One Requirements -->
+        <div style="background-color: #ffffff; padding: 18px; border-left: 5px solid #0b532c; border-radius: 6px; margin-bottom: 18px; box-shadow: 0 2px 5px rgba(0,0,0,0.06);">
+            <h3 style="color: #0b532c; margin-bottom: 8px;">1. Form One Entry Requirements</h3>
+            <ul style="padding-left: 20px; line-height: 1.8;">
+                <li><strong>Academic Qualification:</strong> Must have successfully completed Standard Seven and passed the Primary School Leaving Examination (PSLE).</li>
+                <li><strong>Result Slip / Selection Letter:</strong> Official PSLE result slip or government selection confirmation letter.</li>
+                <li><strong>Birth Certificate:</strong> A certified copy of the student's Birth Certificate (RITA).</li>
+                <li><strong>Primary School Leaving Certificate:</strong> Copy of the leaving certificate from the previous primary school.</li>
+            </ul>
+        </div>
+
+        <!-- Transfer Students Requirements -->
+        <div style="background-color: #ffffff; padding: 18px; border-left: 5px solid #d4af37; border-radius: 6px; margin-bottom: 18px; box-shadow: 0 2px 5px rgba(0,0,0,0.06);">
+            <h3 style="color: #0b532c; margin-bottom: 8px;">2. Transfer Students (Form Two – Form Four)</h3>
+            <ul style="padding-left: 20px; line-height: 1.8;">
+                <li><strong>Official Transfer Form:</strong> Approved transfer permit signed by the previous Head of School and Regional/District Education Officer.</li>
+                <li><strong>PReM Number:</strong> Student's unique Premature/Primary-Secondary Registration Number (PReM) for electronic system transfer.</li>
+                <li><strong>Progressive Academic Report:</strong> End-of-term academic transcripts from the previous secondary school.</li>
+                <li><strong>Form Two National Assessment (FTNA):</strong> For students transferring into Form Three or Form Four, a copy of the NECTA Form Two result slip is mandatory.</li>
+            </ul>
+        </div>
+
+        <!-- General Documents -->
+        <div style="background-color: #ffffff; padding: 18px; border-left: 5px solid #0b532c; border-radius: 6px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.06);">
+            <h3 style="color: #0b532c; margin-bottom: 8px;">3. General Mandatory Documents (All Applicants)</h3>
+            <ul style="padding-left: 20px; line-height: 1.8;">
+                <li><strong>Medical Examination Form:</strong> Duly filled and stamped by a Medical Officer from a recognized Government Hospital.</li>
+                <li><strong>Passport-Size Photographs:</strong> Four (4) recent colored passport-size photos with a blue or white background.</li>
+                <li><strong>Parent/Guardian ID:</strong> Copy of NIDA ID or Voter's ID of the parent or legal guardian.</li>
+            </ul>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 20px;">
+            <a href="admissions.html" style="color: #0b532c; font-weight: bold; text-decoration: none; padding: 10px 15px; background: #e2eef8; border-radius: 5px;">&larr; Back to Admissions</a>
+            <a href="application-process.html" style="color: #ffd700; font-weight: bold; text-decoration: none; padding: 10px 18px; background: #0b532c; border-radius: 5px;">Next: Application Process &rarr;</a>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>MGAWA SECONDARY SCHOOL</strong></p>
+        <p style="color: #ffd700; font-size: 14px;">Education for a Better Future — <em>"Education is Power"</em></p>
+    </footer>
+
+    <script>
+        function openDashboard() { document.getElementById("myDashboard").style.width = "250px"; }
+        function closeDashboard() { document.getElementById("myDashboard").style.width = "0"; }
+    </script>
+</body>
+</html>

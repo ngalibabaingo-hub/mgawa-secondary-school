@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Life - Mgawa Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body.students-page {
+            background-color: #eef4fa;
+        }
+        .section-card {
+            background-color: #ffffff;
+            padding: 24px;
+            border-radius: 8px;
+            border-left: 5px solid #0b532c;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+            margin-bottom: 25px;
+        }
+        .section-card.gold {
+            border-left-color: #d4af37;
+        }
+        .section-card h3 {
+            color: #0b532c;
+            font-size: 21px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #d4af37;
+            display: inline-block;
+            padding-bottom: 4px;
+        }
+        /* Picha za Michezo na Maktaba - Zinaonekana Nzima Bila Kukatwa */
+        .feature-img {
+            width: 100%;
+            height: auto;
+            max-height: 450px;
+            object-fit: cover;
+            object-position: top center;
+            border-radius: 8px;
+            border: 3px solid #d4af37;
+            margin-top: 15px;
+            display: block;
+        }
+        /* Grid ya Klabu za Wanafunzi */
+        .clubs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .club-box {
+            background-color: #f4f7f5;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #d8e2dc;
+        }
+        .club-box h4 {
+            color: #0b532c;
+            margin-bottom: 6px;
+        }
+        /* Grid ya Gallery - Picha Nzima na Safi */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 15px;
+        }
+        .gallery-item {
+            background-color: #ffffff;
+            border: 2px solid #d4af37;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: auto; /* Inazuia picha kukatwa juu au chini */
+            display: block;
+        }
+        .gallery-item p {
+            padding: 12px;
+            font-size: 15px;
+            font-weight: bold;
+            color: #0b532c;
+            background-color: #f8fbff;
+            border-top: 1px solid #e0e8f0;
+        }
+        @media (max-width: 700px) {
+            .gallery-grid, .clubs-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="students-page">
+
+    <header>
+        <div class="header-brand">
+            <img src="logo.png" alt="Coat of Arms" class="school-logo">
+            <div>
+                <h1>MGAWA SECONDARY SCHOOL</h1>
+                <p>Quality Education for National Development</p>
+                <p style="color: #ffd700; font-style: italic; font-weight: bold; font-size: 13px;">School Motto: "Education is Power"</p>
+            </div>
+        </div>
+        <button class="menu-btn" onclick="openDashboard()">☰</button>
+    </header>
+
+    <!-- Dashboard ya Kulia -->
+    <div id="myDashboard" class="right-dashboard">
+        <button class="close-btn" onclick="closeDashboard()">&times;</button>
+        <a href="index.html">Home Page</a>
+        <a href="about.html">About Us</a>
+        <a href="academics.html">Academic Sections</a>
+        <a href="students.html" class="active">Students</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="container" style="background: transparent; box-shadow: none; padding: 10px 20px;">
+        <h2>Student Life & Activities</h2>
+        <p style="margin-bottom: 20px; color: #444;">
+            At Mgawa Secondary School, we nurture well-rounded students through academic excellence, active student clubs, competitive sports, and modern library facilities.
+        </p>
+
+        <!-- 1. SCHOOL LIBRARY SECTION -->
+        <div class="section-card">
+            <h3>1. School Library & Reading Culture</h3>
+            <p>
+                Our school library provides a quiet and resourceful environment stocked with TIE textbooks, reference materials, past NECTA examination papers, encyclopedias, and storybooks to encourage independent study and research.
+            </p>
+            <img src="library.jpg" alt="Mgawa Secondary School Library" class="feature-img">
+        </div>
+
+        <!-- 2. STUDENT CLUBS SECTION -->
+        <div class="section-card gold">
+            <h3>2. Student Clubs & Societies</h3>
+            <p>Every student is encouraged to join at least one club to build leadership, teamwork, and creativity:</p>
+            <div class="clubs-grid">
+                <div class="club-box">
+                    <h4>🔬 Science & Innovation Club</h4>
+                    <p>Conducts practical experiments, science exhibitions, and environmental technology projects.</p>
+                </div>
+                <div class="club-box">
+                    <h4>🗣️ English Debate & Journalism Club</h4>
+                    <p>Builds public speaking confidence, critical thinking, and school newsletter writing.</p>
+                </div>
+                <div class="club-box">
+                    <h4>🌱 Environmental & Wildlife Club</h4>
+                    <p>Leads tree planting, campus cleanliness, and conservation awareness campaigns.</p>
+                </div>
+                <div class="club-box">
+                    <h4>🩺 Health, Red Cross & Scouts</h4>
+                    <p>Promotes first-aid skills, personal hygiene, peer counseling, and community service.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. SPORTS & GAMES SECTION -->
+        <div class="section-card">
+            <h3>3. Sports & Physical Education</h3>
+            <p>
+                Physical fitness and teamwork are vital parts of student life. Students participate in inter-class tournaments and regional school competitions (UMISSETA) in <strong>Football, Netball, Volleyball, Basketball, and Athletics</strong>.
+            </p>
+            <img src="gallery4.jpg" alt="Students Playing Sports" class="feature-img">
+        </div>
+
+        <!-- 4. STUDENT PHOTO GALLERY -->
+        <div class="section-card gold">
+            <h3>4. Student Life Gallery</h3>
+            <p>Memorable moments from classrooms, laboratories, clubs, and school events:</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="gallery1.jpg" alt="Classroom Learning">
+                    <p>Interactive Classroom Sessions</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery2.jpg" alt="Science Practicals">
+                    <p>Science Laboratory Practicals</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery3.jpg" alt="Debate Club">
+                    <p>Inter-Class Debate Competition</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="gallery4.jpg" alt="Sports Day">
+                    <p>Annual School Sports Bonanza</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p><strong>MGAWA SECONDARY SCHOOL</strong></p>
+        <p style="color: #ffd700; font-size: 14px;">Education for a Better Future — <em>"Education is Power"</em></p>
+    </footer>
+
+    <script>
+        function openDashboard() { document.getElementById("myDashboard").style.width = "250px"; }
+        function closeDashboard() { document.getElementById("myDashboard").style.width = "0"; }
+    </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Process - Mgawa Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #eef4fa;">
+
+    <header>
+        <div class="header-brand">
+            <img src="logo.png" alt="Coat of Arms" class="school-logo">
+            <div>
+                <h1>MGAWA SECONDARY SCHOOL</h1>
+                <p>Quality Education for National Development</p>
+                <p style="color: #ffd700; font-style: italic; font-weight: bold; font-size: 13px;">School Motto: "Education is Power"</p>
+            </div>
+        </div>
+        <button class="menu-btn" onclick="openDashboard()">☰</button>
+    </header>
+
+    <!-- Dashboard ya Kulia -->
+    <div id="myDashboard" class="right-dashboard">
+        <button class="close-btn" onclick="closeDashboard()">&times;</button>
+        <a href="index.html">Home Page</a>
+        <a href="about.html">About Us</a>
+        <a href="academics.html">Academic Sections</a>
+        <a href="students.html">Students</a>
+        <a href="admissions.html" class="active">Admissions</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="container" style="background-color: #f8fbff; border: 1px solid #d0e2f2;">
+        <h2>Step-by-Step Application Process</h2>
+        <p style="margin-bottom: 20px;">
+            Applying to join <strong>Mgawa Secondary School</strong> is simple and transparent. Follow the five (5) steps below to complete your registration:
+        </p>
+
+        <!-- Step 1 -->
+        <div style="background-color: #ffffff; padding: 16px; border-left: 5px solid #0b532c; border-radius: 6px; margin-bottom: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <h3 style="color: #0b532c; margin-bottom: 5px;">Step 1: Verify Admission Requirements</h3>
+            <p>Check the <a href="requirements.html" style="color: #0b532c; font-weight: bold;">Admission Requirements</a> page to confirm that you have all academic certificates, birth certificate, and identification documents ready.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div style="background-color: #ffffff; padding: 16px; border-left: 5px solid #d4af37; border-radius: 6px; margin-bottom: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <h3 style="color: #0b532c; margin-bottom: 5px;">Step 2: Complete the Application Form</h3>
+            <p>Fill out the <a href="apply.html" style="color: #0b532c; font-weight: bold;">Online Application Form</a> directly on this website, or visit the Mgawa Secondary School Administration Office during working hours (Monday – Friday, 8:00 AM – 4:00 PM) to pick up a physical form.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div style="background-color: #ffffff; padding: 16px; border-left: 5px solid #0b532c; border-radius: 6px; margin-bottom: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <h3 style="color: #0b532c; margin-bottom: 5px;">Step 3: Document Submission & Assessment</h3>
+            <p>Submit copies of your academic records to the Academic Master's Office. Transfer applicants may undergo a brief placement assessment to evaluate their academic readiness.</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div style="background-color: #ffffff; padding: 16px; border-left: 5px solid #d4af37; border-radius: 6px; margin-bottom: 15px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <h3 style="color: #0b532c; margin-bottom: 5px;">Step 4: Admission Approval & Confirmation</h3>
+            <p>Once your application is reviewed and approved by the Admissions Committee, the school will notify the parent/guardian via phone call or SMS.</p>
+        </div>
+
+        <!-- Step 5 -->
+        <div style="background-color: #ffffff; padding: 16px; border-left: 5px solid #0b532c; border-radius: 6px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <h3 style="color: #0b532c; margin-bottom: 5px;">Step 5: Collect Joining Instructions & Report</h3>
+            <p>Review the <a href="joining-instructions.html" style="color: #0b532c; font-weight: bold;">Joining Instructions</a>, prepare the required school uniform and stationery, and report to school on the official opening date.</p>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 20px;">
+            <a href="admissions.html" style="color: #0b532c; font-weight: bold; text-decoration: none; padding: 10px 15px; background: #e2eef8; border-radius: 5px;">&larr; Back to Admissions</a>
+            <a href="apply.html" style="color: #ffd700; font-weight: bold; text-decoration: none; padding: 10px 18px; background: #0b532c; border-radius: 5px;">Proceed to Apply Online &rarr;</a>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>MGAWA SECONDARY SCHOOL</strong></p>
+        <p style="color: #ffd700; font-size: 14px;">Education for a Better Future — <em>"Education is Power"</em></p>
+    </footer>
+
+    <script>
+        function openDashboard() { document.getElementById("myDashboard").style.width = "250px"; }
+        function closeDashboard() { document.getElementById("myDashboard").style.width = "0"; }
+    </script>
+</body>
+</html>

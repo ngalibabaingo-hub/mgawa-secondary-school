@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us - Mgawa Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-brand">
+            <img src="logo.png" alt="Coat of Arms" class="school-logo">
+            <div>
+                <h1>MGAWA SECONDARY SCHOOL</h1>
+                <p>Quality Education for National Development</p>
+                <p style="color: #d4af37; font-style: italic; font-weight: bold; font-size: 14px; margin-top: 3px;">School Motto: "Education is Power"</p>
+            </div>
+        </div>
+        <button class="menu-btn" onclick="openDashboard()">☰</button>
+    </header>
+
+    <div id="myDashboard" class="right-dashboard">
+        <button class="close-btn" onclick="closeDashboard()">&times;</button>
+        <a href="index.html">Home Page</a>
+        <a href="about.html" class="active">About Us</a>
+               <a href="admissions.html">Admissions</a>
+        <a href="academics.html">Academic Sections</a>
+                <a href="contact.html">Contact</a>
+        <a href="students.html">Students</a>
+
+
+       
+    </div>
+
+    <div class="container">
+        <h2>About Mgawa Secondary School</h2>
+
+        <!-- SCHOOL MOTTO BANNER -->
+        <div style="background-color: #0b5324; color: #ffffff; padding: 15px 20px; border-left: 5px solid #d4af37; border-radius: 5px; margin-bottom: 25px; text-align: center;">
+            <h3 style="color: #d4af37; margin-bottom: 5px; letter-spacing: 1px;">OUR SCHOOL MOTTO</h3>
+            <p style="font-size: 20px; font-style: italic; font-weight: bold;">"Education is Power"</p>
+        </div>
+
+        <!-- 1. HISTORY / BACKGROUND SECTION -->
+        <div class="history-section">
+            <h3>Our Background & History</h3>
+            <p>
+                Mgawa Secondary School was established on 10 January 2007 with a clear and inspiring purpose: to expand access to quality secondary education and unlock the hidden talents of young learners. From its humble beginnings, the school has steadily grown into a trusted pillar of academic excellence, strong discipline, and character building.
+            </p>
+            <p>
+                Guided by committed educators and supported by parents and the local community, Mgawa Secondary School continues to empower students with the knowledge, confidence, and resilience needed to succeed in national examinations and become productive citizens.
+            </p>
+        </div>
+
+        <!-- 2. VISION SECTION (WITH UNIQUE IMAGE) -->
+        <div class="vm-card">
+            <img src="vision.jpg" alt="Our Vision - Academic Excellence">
+            <div class="vm-text">
+                <h3>Our Vision</h3>
+                <p>
+                    To be a premier center of academic excellence that nurtures skilled, ethical, and patriotic graduates—equipping every learner with the knowledge, leadership qualities, and integrity required to transform their communities and contribute meaningfully to national development.
+                </p>
+            </div>
+        </div>
+
+        <!-- 3. MISSION SECTION (WITH ATTRACTIVE IMAGE) -->
+        <div class="vm-card reverse">
+            <img src="mission.jpg" alt="Our Mission - Supportive Learning Environment">
+            <div class="vm-text">
+                <h3>Our Mission</h3>
+                <p>
+                    To provide a safe, inclusive, and stimulating learning environment supported by dedicated teachers and effective teaching methods that foster creativity, critical thinking, self-discipline, and outstanding academic achievement for every student.
+                </p>
+            </div>
+        </div>
+
+        <!-- 4. SCHOOL OBJECTIVES SECTION -->
+        <div class="history-section" style="margin-top: 25px; background-color: #f9fbf9; padding: 20px; border-left: 4px solid #d4af37; border-radius: 5px;">
+            <h3>Our School Objectives</h3>
+            <p style="margin-bottom: 10px;">In alignment with our motto, <em>"Education is Power,"</em> Mgawa Secondary School is dedicated to achieving the following key objectives:</p>
+            <ul style="padding-left: 20px; line-height: 1.8;">
+                <li><strong>Academic Excellence:</strong> To prepare students thoroughly for national examinations (NECTA) and higher learning institutions through effective teaching and continuous assessment.</li>
+                <li><strong>Moral & Character Development:</strong> To instill strong discipline, integrity, respect, and good ethical values in every learner.</li>
+                <li><strong>Science, Innovation & Critical Thinking:</strong> To promote practical skills, scientific inquiry, and problem-solving abilities to meet modern societal challenges.</li>
+                <li><strong>Talent Nurturing & Holistic Growth:</strong> To support co-curricular activities including sports, debate, and environmental clubs to develop well-rounded individuals.</li>
+                <li><strong>Patriotism & Community Service:</strong> To cultivate responsible, self-reliant, and patriotic citizens who actively contribute to community and national development.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Mgawa Secondary School — <br><em>"Education is Power"</em>. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function openDashboard() { document.getElementById("myDashboard").style.width = "250px"; }
+        function closeDashboard() { document.getElementById("myDashboard").style.width = "0"; }
+    </script>
+</body>
+</html>

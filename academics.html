@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Sections - Mgawa Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="academics-page" style="background-color: #e6f2fa;">
+
+    <header>
+        <div class="header-brand">
+            <img src="logo.png" alt="Coat of Arms" class="school-logo">
+            <div>
+                <h1>MGAWA SECONDARY SCHOOL</h1>
+                <p>Quality Education for National Development</p>
+                <p style="color: #d4af37; font-style: italic; font-weight: bold; font-size: 14px; margin-top: 3px;">School Motto: "Education is Power"</p>
+            </div>
+        </div>
+        <button class="menu-btn" onclick="openDashboard()">☰</button>
+    </header>
+
+    <!-- Dashboard ya Kulia -->
+    <div id="myDashboard" class="right-dashboard">
+        <button class="close-btn" onclick="closeDashboard()">&times;</button>
+        <a href="index.html">Home Page</a>
+        <a href="about.html">About Us</a>
+        <a href="academics.html" class="active">Academic Sections</a>
+
+         <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+        <a href="students.html">Students</a>
+       
+    </div>
+
+    <div class="container" style="background-color: #f4faff; border: 1px solid #cce4f7;">
+        <h2>Academic Sections & Departments</h2>
+        <p style="margin-bottom: 20px;">
+            At Mgawa Secondary School, our academic programs follow the official Tanzania Institute of Education (TIE) and NECTA curriculum. We are organized into specialized academic departments to ensure focused teaching and strong examination performance.
+        </p>
+
+        <!-- 1. SCIENCE DEPARTMENT (PICHA IKO CHINI YA MAANDISHI) -->
+        <div style="background-color: #ffffff; padding: 20px; border-left: 5px solid #0b5324; border-radius: 5px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,80,140,0.08);">
+            <h3 style="color: #0b5324; margin-bottom: 8px;">1. Science & Mathematics Department</h3>
+            <p style="margin-bottom: 8px;">Equipped with modern science laboratories for practical experiments and analytical problem-solving.</p>
+            <ul style="padding-left: 20px; margin-bottom: 15px;">
+                <li><strong>Core Subjects:</strong> Physics, Chemistry, Biology, and Basic Mathematics.</li>
+                <li><strong>Practical Focus:</strong> Weekly laboratory sessions, science exhibitions, and ICT integration.</li>
+            </ul>
+            <img src="science.jpg" alt="Science Laboratory" style="width: 100%; max-width: 500px; height: 260px; object-fit: cover; border-radius: 8px; border: 2px solid #0b5324; display: block;">
+        </div>
+
+        <!-- 2. ARTS & SOCIAL SCIENCES DEPARTMENT (PICHA IKO CHINI YA MAANDISHI) -->
+        <div style="background-color: #ffffff; padding: 20px; border-left: 5px solid #d4af37; border-radius: 5px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,80,140,0.08);">
+            <h3 style="color: #0b5324; margin-bottom: 8px;">2. Arts & Social Sciences Department</h3>
+            <p style="margin-bottom: 8px;">Nurturing critical thinking, historical awareness, civic responsibility, and global understanding.</p>
+            <ul style="padding-left: 20px; margin-bottom: 15px;">
+                <li><strong>Core Subjects:</strong> History, Geography, and Civics.</li>
+                <li><strong>Practical Focus:</strong> Field study tours, environmental conservation projects, and civic leadership forums.</li>
+            </ul>
+            <img src="art.jpg" alt="Arts and Social Sciences" style="width: 100%; max-width: 500px; height: 260px; object-fit: cover; border-radius: 8px; border: 2px solid #d4af37; display: block;">
+
+        </div>
+
+        <!-- 3. LANGUAGES DEPARTMENT -->
+        <div style="background-color: #ffffff; padding: 18px; border-left: 5px solid #0b5324; border-radius: 5px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,80,140,0.08);">
+            <h3 style="color: #0b5324; margin-bottom: 8px;">3. Languages & Communication Department</h3>
+            <p style="margin-bottom: 8px;">Building fluency, public speaking confidence, and strong comprehension skills.</p>
+            <ul style="padding-left: 20px;">
+                <li><strong>Core Subjects:</strong> English Language, Kiswahili, and Literature in English.</li>
+                <li><strong>Practical Focus:</strong> Inter-class debates, essay writing competitions, and reading clubs.</li>
+            </ul>
+        </div>
+
+        <!-- 4. BUSINESS & COMMERCIAL DEPARTMENT -->
+        <div style="background-color: #ffffff; padding: 18px; border-left: 5px solid #d4af37; border-radius: 5px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,80,140,0.08);">
+            <h3 style="color: #0b5324; margin-bottom: 8px;">4. Business & Commercial Studies Department</h3>
+            <p style="margin-bottom: 8px;">Preparing learners with foundational entrepreneurship, financial literacy, and accounting skills.</p>
+            <ul style="padding-left: 20px;">
+                <li><strong>Core Subjects:</strong> Book-Keeping and Commerce.</li>
+                <li><strong>Practical Focus:</strong> School entrepreneurship projects and financial management workshops.</li>
+            </ul>
+        </div>
+
+        <!-- 5. EXAMINATIONS & ACADEMIC ASSESSMENT -->
+        <div style="background-color: #083d1a; color: #ffffff; padding: 18px; border-radius: 5px; margin-top: 25px;">
+            <h3 style="color: #d4af37; margin-bottom: 8px;">Academic Assessment & Examinations</h3>
+            <p>
+                Student progress is closely monitored through weekly tests, monthly assessments, Midterm, Terminal, and Annual Examinations, alongside Pre-National mock exams for <strong>Form II (FTNA)</strong> and <strong>Form IV (CSEE)</strong> candidates.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Mgawa Secondary School — <em>"Education is Power"</em>. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function openDashboard() { document.getElementById("myDashboard").style.width = "250px"; }
+        function closeDashboard() { document.getElementById("myDashboard").style.width = "0"; }
+    </script>
+</body>
+</html>

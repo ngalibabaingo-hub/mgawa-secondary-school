@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Online - Mgawa Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #eef4fa;">
+
+    <header>
+        <div class="header-brand">
+            <img src="logo.png" alt="Coat of Arms" class="school-logo">
+            <div>
+                <h1>MGAWA SECONDARY SCHOOL</h1>
+                <p>Quality Education for National Development</p>
+                <p style="color: #ffd700; font-style: italic; font-weight: bold; font-size: 13px;">School Motto: "Education is Power"</p>
+            </div>
+        </div>
+        <button class="menu-btn" onclick="openDashboard()">☰</button>
+    </header>
+
+    <!-- Dashboard ya Kulia -->
+    <div id="myDashboard" class="right-dashboard">
+        <button class="close-btn" onclick="closeDashboard()">&times;</button>
+        <a href="index.html">Home Page</a>
+        <a href="about.html">About Us</a>
+        <a href="academics.html">Academic Sections</a>
+        <a href="students.html">Students</a>
+        <a href="admissions.html" class="active">Admissions</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="container" style="background-color: #f8fbff; border: 1px solid #d0e2f2;">
+        <h2>Online Student Application Form</h2>
+        <p style="margin-bottom: 18px;">
+            Please fill in all the required details accurately below. Our Admissions Office will review your application and contact you shortly.
+        </p>
+
+        <form onsubmit="alert('Congratulations! Your online application for Mgawa Secondary School has been submitted. Our office will contact you shortly.'); return false;" style="background-color: #ffffff; padding: 22px; border-radius: 8px; border-top: 4px solid #0b532c; box-shadow: 0 2px 6px rgba(0,0,0,0.06);">
+            
+            <h3 style="color: #0b532c; border-bottom: 1px solid #d4af37; padding-bottom: 5px; margin-bottom: 12px;">A. Student Personal Details</h3>
+
+            <label>Student's Full Name (as on Birth Certificate):</label>
+            <input type="text" required placeholder="e.g. Amina Juma Mwakyusa">
+
+            <label>Date of Birth:</label>
+            <input type="date" required>
+
+            <label>Gender:</label>
+            <select required>
+                <option value="">-- Select Gender --</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+
+            <label>Home Address / Ward / District:</label>
+            <input type="text" required placeholder="e.g. Iyunga, Mbeya">
+
+            <h3 style="color: #0b532c; border-bottom: 1px solid #d4af37; padding-bottom: 5px; margin: 22px 0 12px;">B. Academic Information</h3>
+
+            <label>Class Applying For:</label>
+            <select required>
+                <option value="">-- Select Class --</option>
+                <option value="Form One">Form One (New Entry)</option>
+                <option value="Form Two">Form Two (Transfer)</option>
+                <option value="Form Three">Form Three (Transfer)</option>
+                <option value="Form Four">Form Four (Transfer)</option>
+            </select>
+
+            <label>Previous School Name:</label>
+            <input type="text" required placeholder="Enter name of previous primary/secondary school">
+
+            <label>NECTA Examination Number / PReM Number (if available):</label>
+            <input type="text" placeholder="e.g. PS0102034-0045">
+
+            <h3 style="color: #0b532c; border-bottom: 1px solid #d4af37; padding-bottom: 5px; margin: 22px 0 12px;">C. Parent / Guardian Contact Information</h3>
+
+            <label>Parent / Guardian Full Name:</label>
+            <input type="text" required placeholder="Enter parent or guardian full name">
+
+            <label>Relationship to Student:</label>
+            <select required>
+                <option value="">-- Select Relationship --</option>
+                <option value="Father">Father</option>
+                <option value="Mother">Mother</option>
+                <option value="Guardian">Guardian</option>
+            </select>
+
+            <label>Primary Phone Number:</label>
+            <input type="tel" required placeholder="e.g. +255 712 345 678">
+
+            <label>Alternative Phone Number (Optional):</label>
+            <input type="tel" placeholder="e.g. +255 754 000 000">
+
+            <label>Additional Notes or Medical Conditions (if any):</label>
+            <textarea rows="3" placeholder="Mention any special health needs or comments..."></textarea>
+
+            <button type="submit" style="width: 100%; margin-top: 20px; font-size: 17px;">Submit Application</button>
+        </form>
+
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 20px;">
+            <a href="admissions.html" style="color: #0b532c; font-weight: bold; text-decoration: none; padding: 10px 15px; background: #e2eef8; border-radius: 5px;">&larr; Back to Admissions</a>
+            <a href="joining-instructions.html" style="color: #0b532c; font-weight: bold; text-decoration: none; padding: 10px 15px; background: #e2eef8; border-radius: 5px;">View Joining Instructions &rarr;</a>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>MGAWA SECONDARY SCHOOL</strong></p>
+        <p style="color: #ffd700; font-size: 14px;">Education for a Better Future — <em>"Education is Power"</em></p>
+    </footer>
+
+    <script>
+        function openDashboard() { document.getElementById("myDashboard").style.width = "250px"; }
+        function closeDashboard() { document.getElementById("myDashboard").style.width = "0"; }
+    </script>
+</body>
+</html>

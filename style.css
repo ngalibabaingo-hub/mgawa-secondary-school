@@ -1,0 +1,269 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f7f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header ya Juu */
+header {
+    background-color: #0b532c; /* Kijani Kirefu */
+    color: #ffffff;
+    padding: 20px;
+    border-bottom: 5px solid #d4af37; /* Dhahabu */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.school-logo {
+    width: 60px;
+    height: auto;
+    background-color: #ffffff;
+    padding: 4px;
+    border-radius: 6px;
+    border: 2px solid #d4af37;
+}
+
+header h1 {
+    font-size: 24px;
+    color: #ffd700;
+}
+
+/* Kitufe cha Kufungua Dashboard (Alama ya ☰ pekee) */
+.menu-btn {
+    background-color: #d4af37;
+    color: #0b532c;
+    border: none;
+    padding: 8px 15px;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    line-height: 1;
+}
+
+.menu-btn:hover {
+    background-color: #ffd700;
+}
+
+/* Dashboard ya Upande wa Kulia */
+.right-dashboard {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    right: 0;
+    background-color: #083d20;
+    overflow-x: hidden;
+    transition: 0.3s;
+    padding-top: 60px;
+    border-left: 4px solid #d4af37;
+}
+
+.right-dashboard a {
+    padding: 15px 25px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #ffffff;
+    display: block;
+    border-bottom: 1px solid #0b532c;
+    transition: 0.2s;
+}
+
+.right-dashboard a:hover, .right-dashboard a.active {
+    background-color: #d4af37;
+    color: #083d20;
+    font-weight: bold;
+}
+
+.right-dashboard .close-btn {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    font-size: 30px;
+    color: #ffd700;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+/* Sehemu Kuu ya Maudhui */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #0b532c;
+    border-bottom: 2px solid #d4af37;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   STYLES ZA UKURASA WA ABOUT US
+========================================= */
+.history-section {
+    background-color: #f9fbf9;
+    border-left: 6px solid #0b532c;
+    border-top: 1px solid #e0e8e2;
+    border-right: 1px solid #e0e8e2;
+    border-bottom: 1px solid #e0e8e2;
+    padding: 25px;
+    border-radius: 0 8px 8px 0;
+    margin-bottom: 30px;
+}
+
+.history-section h3 {
+    color: #0b532c;
+    font-size: 22px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #d4af37;
+    display: inline-block;
+    padding-bottom: 4px;
+}
+
+.history-section p {
+    margin-bottom: 12px;
+    text-align: justify;
+    color: #2c3e35;
+}
+
+/* Kadi za Vision na Mission zenye Picha */
+.vm-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: #ffffff;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.vm-card.reverse {
+    flex-direction: row-reverse;
+    background-color: #f4f7f5;
+}
+
+.vm-card img {
+    width: 42%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 3px solid #0b532c;
+}
+
+.vm-text {
+    width: 58%;
+}
+
+.vm-text h3 {
+    color: #0b532c;
+    font-size: 22px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #d4af37;
+    display: inline-block;
+    padding-bottom: 4px;
+}
+
+.vm-text p {
+    color: #333;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* =========================================
+   PICHA ZA HOME & STUDENTS
+========================================= */
+.student-photo-box {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.student-photo-box img {
+    width: 100%;
+    max-width: 750px;
+    border-radius: 8px;
+    border: 4px solid #d4af37;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.student-photo-box p {
+    font-style: italic;
+    color: #555;
+    margin-top: 8px;
+}
+
+/* =========================================
+   FOMU (ADMISSIONS & CONTACT)
+========================================= */
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #0b532c;
+}
+
+form input, form select, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    margin-top: 15px;
+    background-color: #0b532c;
+    color: #ffd700;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+form button:hover {
+    background-color: #083d20;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #0b532c;
+    color: #ffffff;
+    margin-top: 40px;
+    border-top: 3px solid #d4af37;
+}
+
+/* Muonekano mzuri kwenye simu (Mobile Responsive) */
+@media (max-width: 700px) {
+    .vm-card, .vm-card.reverse {
+        flex-direction: column;
+    }
+    .vm-card img, .vm-text {
+        width: 100%;
+    }
+}

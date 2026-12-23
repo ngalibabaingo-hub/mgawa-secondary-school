@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joining Instructions - Mgawa Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #eef4fa;">
+
+    <header>
+        <div class="header-brand">
+            <img src="logo.png" alt="Coat of Arms" class="school-logo">
+            <div>
+                <h1>MGAWA SECONDARY SCHOOL</h1>
+                <p>Quality Education for National Development</p>
+                <p style="color: #ffd700; font-style: italic; font-weight: bold; font-size: 13px;">School Motto: "Education is Power"</p>
+            </div>
+        </div>
+        <button class="menu-btn" onclick="openDashboard()">☰</button>
+    </header>
+
+    <!-- Dashboard ya Kulia -->
+    <div id="myDashboard" class="right-dashboard">
+        <button class="close-btn" onclick="closeDashboard()">&times;</button>
+        <a href="index.html">Home Page</a>
+        <a href="about.html">About Us</a>
+        <a href="academics.html">Academic Sections</a>
+        <a href="students.html">Students</a>
+        <a href="admissions.html" class="active">Admissions</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="container" style="background-color: #f8fbff; border: 1px solid #d0e2f2;">
+        <h2>Student Joining Instructions</h2>
+        <p style="margin-bottom: 20px;">
+            Congratulations on being selected to join <strong>Mgawa Secondary School</strong>! Every admitted student must report with the following required items and adhere strictly to school regulations:
+        </p>
+
+        <!-- 1. School Uniform -->
+        <div style="background-color: #ffffff; padding: 18px; border-left: 5px solid #0b532c; border-radius: 6px; margin-bottom: 18px; box-shadow: 0 2px 5px rgba(0,0,0,0.06);">
+            <h3 style="color: #0b532c; margin-bottom: 8px;">1. Official School Uniform</h3>
+            <ul style="padding-left: 20px; line-height: 1.8;">
+                <li><strong>Boys:</strong> Two (2) pairs of dark blue trousers (standard fit, not tight/skinny), two (2) white short-sleeved shirts, school tie, black leather shoes, and white socks.</li>
+                <li><strong>Girls:</strong> Two (2) dark blue pleated skirts (below the knee), two (2) white short-sleeved blouses, school tie, black flat leather shoes, and white socks.</li>
+                <li><strong>Sweater & Sports Gear:</strong> Dark green V-neck school sweater, school track suit, and white sports canvas shoes for Physical Education.</li>
+            </ul>
+        </div>
+
+        <!-- 2. Academic Stationery -->
+        <div style="background-color: #ffffff; padding: 18px; border-left: 5px solid #d4af37; border-radius: 6px; margin-bottom: 18px; box-shadow: 0 2px 5px rgba(0,0,0,0.06);">
+            <h3 style="color: #0b532c; margin-bottom: 8px;">2. Academic & Stationery Requirements</h3>
+            <ul style="padding-left: 20px; line-height: 1.8;">
+                <li>At least <strong>10 Counter Books</strong> (Quire 2 and Quire 3) for core subjects.</li>
+                <li>Complete Mathematical Set (Oxford or equivalent), 30cm clear ruler, and scientific calculator (for Form III & IV).</li>
+                <li>Blue/black ballpoint pens, HB pencils, eraser, and a sturdy school backpack.</li>
+                <li>English-Swahili Dictionary (Kamusi) and Atlas (recommended).</li>
+            </ul>
+        </div>
+
+        <!-- 3. Discipline & Reporting Guidelines -->
+        <div style="background-color: #ffffff; padding: 18px; border-left: 5px solid #0b532c; border-radius: 6px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.06);">
+            <h3 style="color: #0b532c; margin-bottom: 8px;">3. Discipline & Reporting Guidelines</h3>
+            <ul style="padding-left: 20px; line-height: 1.8;">
+                <li><strong>Accompaniment:</strong> Every new student must be accompanied by a parent or registered guardian on the reporting day for official registration.</li>
+                <li><strong>Prohibited Items:</strong> Mobile phones, smartwatches, jewelry, civilian clothes, and any harmful substances are strictly forbidden at school.</li>
+                <li><strong>Attendance & Punctuality:</strong> All students must attend morning assembly by 7:15 AM and maintain high standards of personal cleanliness and respect.</li>
+            </ul>
+        </div>
+
+        <div style="background-color: #fff9e6; border-left: 4px solid #d4af37; padding: 12px 16px; border-radius: 5px; font-size: 14px; margin-bottom: 20px;">
+            <strong>Note:</strong> Specific school contributions, lunch arrangements, and exact reporting dates are issued directly by the School Administration upon admission confirmation.
+        </div>
+
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+            <a href="admissions.html" style="color: #0b532c; font-weight: bold; text-decoration: none; padding: 10px 15px; background: #e2eef8; border-radius: 5px;">&larr; Back to Admissions</a>
+            <a href="contact.html" style="color: #ffd700; font-weight: bold; text-decoration: none; padding: 10px 18px; background: #0b532c; border-radius: 5px;">Contact School Office &rarr;</a>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>MGAWA SECONDARY SCHOOL</strong></p>
+        <p style="color: #ffd700; font-size: 14px;">Education for a Better Future — <em>"Education is Power"</em></p>
+    </footer>
+
+    <script>
+        function openDashboard() { document.getElementById("myDashboard").style.width = "250px"; }
+        function closeDashboard() { document.getElementById("myDashboard").style.width = "0"; }
+    </script>
+</body>
+</html>
