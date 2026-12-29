@@ -1,1 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Three Streams - Mgawa Secondary School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: #eef4fa;">
+    <header>
+        <div class="header-brand">
+            <img src="logo.png" alt="Coat of Arms" class="school-logo">
+            <div>
+                <h1>MGAWA SECONDARY SCHOOL</h1>
+                <p>Quality Education for National Development</p>
+                <p style="color: #ffd700; font-style: italic; font-weight: bold; font-size: 13px;">School Motto: "Education is Power"</p>
+            </div>
+        </div>
+        <button class="menu-btn" onclick="openDashboard()">☰</button>
+    </header>
+
+    <div id="myDashboard" class="right-dashboard">
+        <button class="close-btn" onclick="closeDashboard()">&times;</button>
+        <a href="index.html">Home Page</a>
+        <a href="about.html">About Us</a>
+        <a href="academics.html">Academic Sections</a>
+        <a href="students.html">Students</a>
+        <a href="admissions.html" class="active">Admissions</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="container" style="background-color: #f8fbff; border: 1px solid #d0e2f2;">
+        <h2>Form Three Available Classes (Streams)</h2>
+        <p style="margin-bottom: 20px;">In Form Three, students specialize in specific subject streams (Science, Arts, or Business):</p>
+
+        <div style="background-color: #ffffff; padding: 18px; border-left: 5px solid #0b532c; border-radius: 6px; margin-bottom: 15px;">
+            <h3 style="color: #0b532c; margin-bottom: 5px;">Form Three A (Science Stream)</h3>
+            <p><strong>Subjects:</strong> Physics, Chemistry, Biology, Basic Mathematics, English, Kiswahili, Civics, History/Geography.</p>
+        </div>
+
+        <div style="background-color: #ffffff; padding: 18px; border-left: 5px solid #d4af37; border-radius: 6px; margin-bottom: 15px;">
+            <h3 style="color: #0b532c; margin-bottom: 5px;">Form Three B (Arts & Languages Stream)</h3>
+            <p><strong>Subjects:</strong> History, Geography, Literature in English, Kiswahili, English, Civics, Biology, Basic Mathematics.</p>
+        </div>
+
+        <div style="background-color: #ffffff; padding: 18px; border-left: 5px solid #0b532c; border-radius: 6px; margin-bottom: 20px;">
+            <h3 style="color: #0b532c; margin-bottom: 5px;">Form Three C (Business Stream)</h3>
+            <p><strong>Subjects:</strong> Book-Keeping, Commerce, Basic Mathematics, English, Kiswahili, Civics, Geography, Biology.</p>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
+            <a href="admissions.html" style="color: #0b532c; font-weight: bold; text-decoration: none; padding: 10px 15px; background: #e2eef8; border-radius: 5px;">&larr; Back to Admissions</a>
+            <a href="apply.html" style="color: #ffd700; font-weight: bold; text-decoration: none; padding: 10px 18px; background: #0b532c; border-radius: 5px;">Apply for Form Three &rarr;</a>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>MGAWA SECONDARY SCHOOL</strong></p>
+        <p style="color: #ffd700; font-size: 14px;">Education for a Better Future — <em>"Education is Power"</em></p>
+    </footer>
+
+    <script>
+        function openDashboard() { document.getElementById("myDashboard").style.width = "250px"; }
+        function closeDashboard() { document.getElementById("myDashboard").style.width = "0"; }
+    </script>
+</body>
+</html>
 
